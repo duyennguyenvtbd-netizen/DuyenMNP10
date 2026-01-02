@@ -1,0 +1,8 @@
+{
+  "name": "Copy of Copy of Bạn Nói Cùng Bé - AI Communication Aid",
+  "description": "An AI-powered application to help children with autism practice communication skills through images, voice, and emotion recognition, with progress tracking for caregivers.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
